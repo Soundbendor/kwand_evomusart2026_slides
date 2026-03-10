@@ -1,0 +1,21 @@
+\begin{table}[htb]
+    %\caption{These balanced accuracy (Bal. Acc.) and macro-averaged F$_1$ scores for single-hidden-layer (MLP) and linear (Lin.) NN probes on the dynamics dataset result from evaluating on the test set given the highest performing hyperparameters found in grid search (MGA/MGS/MGM/MGL = MusicGen-(Audio Codec/Small/Medium/Large), Concat. = concatenated mel, chroma, and MFCC features).}
+\label{combined_result_unbal}
+\centering
+\begin{tabular}{|p{0.07\linewidth}|x{0.09\linewidth}| x{0.09\linewidth}| x{0.09\linewidth}| y{0.09\linewidth}|}
+\hline
+    \thead{Model} & \thead{Bal. Acc.\\(MLP)} & \thead{F$_1$-Macro\\(MLP)} & \thead{Bal. Acc.\\(Lin.)} & \thead{F$_1$-Macro\\(Lin.)} \\
+\hline
+Jukebox & 0.9993  & 0.9987  & 0.9994  & 0.9992 \\ 
+MGL  & 0.9693  & 0.9570  & 0.9955  & 0.9922 \\ 
+MGM  & 0.9573  & 0.9377  & 0.9876  & 0.9793 \\ 
+MGS  & 0.9503  & 0.9322  & 0.9624  & 0.9411 \\ 
+MGA  & 0.5509  & 0.5094  & 0.3695  & 0.3507 \\ 
+\hline
+Mel  & 0.6457  & 0.6279  & 0.6787  & 0.6161 \\ 
+MFCC & 0.8113  & 0.7361  & 0.5905  & 0.5507 \\ 
+Chroma  & 0.3447  & 0.3405  & 0.2135  & 0.1997 \\ 
+Concat.   & 0.8633  & 0.8371  & 0.8012  & 0.7506 \\ 
+\hline
+\end{tabular}
+\end{table}

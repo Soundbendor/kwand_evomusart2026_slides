@@ -1,0 +1,19 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[0] Config.pm:310> INFO - Logfile is 'main.blg'
+[75] biber:340> INFO - === Tue Mar 10, 2026, 15:12:06
+[174] Biber.pm:419> INFO - Reading 'main.bcf'
+[232] Biber.pm:979> INFO - Found 5 citekeys in bib section 0
+[242] Biber.pm:4419> INFO - Processing section 0
+[262] Biber.pm:4610> INFO - Looking for bibtex file 'refs.bib' for section 0
+[297] bibtex.pm:1713> INFO - LaTeX decoding ...
+[559] bibtex.pm:1519> INFO - Found BibTeX data source 'refs.bib'
+[713] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[713] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[713] Biber.pm:4239> INFO - Sorting list 'nyt/global//global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[713] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
+[748] bbl.pm:660> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[750] bbl.pm:763> INFO - Output to main.bbl
+[750] Biber.pm:131> WARN - Duplicate entry key: 'child_generating_2019' in file 'refs.bib', skipping ...
+[751] Biber.pm:131> WARN - Duplicate entry key: 'agostinelli_musiclm_2023' in file 'refs.bib', skipping ...
+[751] Biber.pm:131> WARN - Duplicate entry key: 'alain_understanding_2018' in file 'refs.bib', skipping ...
+[751] Biber.pm:133> INFO - WARNINGS: 3

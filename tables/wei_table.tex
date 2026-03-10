@@ -1,0 +1,21 @@
+\begin{table}[htb]
+    \scriptsize
+    \centering
+    %\caption{These accuracy results are from \cite{wei2024music}'s publication.}\label{wei_table}
+\begin{tabular}{|p{0.08\linewidth}|x{0.08\linewidth}|  x{0.08\linewidth}| x{0.08\linewidth}| x{0.08\linewidth}| x{0.08\linewidth}| x{0.08\linewidth}| y{0.08\linewidth}|}
+\hline
+    \thead{Model} & \thead{Notes} & \thead{Intvl.} &  \thead{Scales} &  \thead{Chords} &  \thead{Chord\\Prog.} & \thead{Tempi\\($R^2$)} & \thead{Time\\Sig.}   \\
+\hline
+Jukebox & 0.951 & 0.995 & 0.978 & 0.997 & 0.971 & 0.993 & 1.000 \\ 
+MGL & 0.866 & 0.972 & 0.905 & 0.989 & 0.901 & 0.965 & 0.905 \\
+MGM & 0.851 & 0.983 & 0.863 & 0.989 & 0.870 & 0.956 & 0.883 \\
+MGS & 0.897 & 0.995 & 0.949 & 0.990 & 0.942 & 0.969 & 0.911 \\
+MGA & 0.729 & 0.965 & 0.383 & 0.879 & 0.330 & 0.947 & 0.677 \\
+\hline
+ Mel & 0.712 & 0.995 & 0.897 & 0.988 & 0.723 & 0.785 & 0.827 \\
+ MFCC & 0.467 & 0.822 & 0.370 & 0.863 & 0.872 & 0.923 & 0.688 \\
+ Chroma & 0.954 & 0.820 & 0.989 & 0.994 & 0.869 & 0.847 & 0.672 \\
+Concat. & 0.941 & 0.997 & 0.972 & 0.992 & 0.868 & 0.947 & 0.833 \\
+\hline
+\end{tabular}
+\end{table}

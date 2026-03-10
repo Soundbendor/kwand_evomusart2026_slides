@@ -1,0 +1,13 @@
+\begin{table}[htb]
+    \caption{Model layer dimension (Dim.) and number of layers (N.L.) (MGA/MGS/MGM/MGL = \texttt{MusicGen}-(Audio Codec/\texttt{Small}/\texttt{Medium}/\texttt{Large}), Concat. = concatenated mel, chroma, and MFCC features). The (+1) refers the outputs of the decoder embedding layer \cite{vaswani_attention_2017}.)  }
+\label{model_table}
+\centering
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|c|}
+\hline
+    \thead{} & \thead{Mel} & \thead{MFCC} & \thead{Chroma} & \thead{Concat.} & \thead{MGA}  & \thead{MGS} & \thead{MGM} & \thead{MGL} & \thead{Jukebox}\\
+\hline
+    N.L. & 1 & 1  & 1  & 1  & 1 & 24 (+1) & 48 (+1) & 48 (+1) &  72 \\
+    Dim. & 768 & 120 & 72 & 960 & 128 & 1024 & 1536 & 2048 & 4800  \\
+\hline
+\end{tabular}
+\end{table}

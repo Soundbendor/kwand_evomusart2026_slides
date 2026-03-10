@@ -1,0 +1,30 @@
+\frametitle{Syntax Highlighting Example }
+\begin{center}
+    \begin{minipage}[t]{0.5\textwidth}
+    \begin{lstlisting}[basicstyle=\tiny]
+    /******  A Love Poem in C  ******/
+    char*lie;
+        double time, me= !0XFACE,
+        not; int rested, get, out;
+        main(ly, die) char ly,**die ;{
+            signed char lotte,
+
+    dear; (char)lotte--;
+        for(get= !me;; not){
+        1 -  out & out ;lie;{
+        char lotte, my= dear,
+        **let= !!me *!not+ ++die;
+            (char*)(lie=
+
+    "The gloves are OFF this time,
+        I detest you, snot\n\0sed GEEK!");
+        do {not= *lie++ & 0xF00L* !me;
+        #define love (char*)lie -
+        love 1s *!(not= atoi(let
+        [get -me?
+             (char)lotte-            ...
+    \end{lstlisting}
+    \end{minipage}
+    \\\bigskip
+    \href{http://www.ioccc.org/1990/westley.c}{A Love Poem in C}, by Brian Westley (1990)
+    \end{center}

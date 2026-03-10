@@ -1,0 +1,21 @@
+\begin{table}[htb]
+    \caption{These seventh chord accuracy scores (training and evaluating on single inversions) for linear probes result from evaluating on the test set given the highest performing hyperparameters found in grid search.}
+\label{combined_result_ch7inv}
+\centering
+\begin{tabular}{|p{0.16\linewidth}|x{0.165\linewidth}|  x{0.165\linewidth}| x{0.165\linewidth}| y{0.165\linewidth}|}
+\hline
+    \thead{Model} & \thead{Root\\Position} & \thead{\ordinalnum{1}\\Inversion} &  \thead{\ordinalnum{2}\\Inversion} &  \thead{\ordinalnum{3}\\Inversion} \\
+\hline
+Jukebox & 0.9708  & 0.9621  & 0.9527  & 0.9559 \\ 
+MGL  & 0.6988  & 0.7293  & 0.7132  & 0.7236 \\ 
+MGM  & 0.5360  & 0.5909  & 0.5728  & 0.6158 \\ 
+MGS  & 0.5976  & 0.6489  & 0.6499  & 0.6697 \\ 
+MGA   & 0.2055  & 0.2220  & 0.1915  & 0.2365 \\ 
+\hline
+Mel.  & 0.2885  & 0.3480  & 0.3562  & 0.2981 \\ 
+MFCC  & 0.2522  & 0.2954  & 0.3074  & 0.3086 \\ 
+Chroma  & 0.1565  & 0.1856  & 0.1686  & 0.1854 \\ 
+Concat.  & 0.3621  & 0.4432  & 0.4272  & 0.4101 \\ 
+\hline
+\end{tabular}
+\end{table}

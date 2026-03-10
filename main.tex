@@ -1,0 +1,233 @@
+% Patrick Donnelly
+\documentclass[10pt, xcolor={table}]{beamer}
+\input{sty/osu.tex}
+
+
+%--------------------
+% Additional Packages
+%--------------------
+% Note: many common packages added by osu.tex
+% add other packages here 
+% ...
+
+\usepackage[
+backend=biber,
+	sorting=nyt,
+	natbib=true,
+    style=authoryear,
+    citestyle=ieee,
+	maxbibnames=99]{biblatex}
+
+
+\usepackage{graphicx,hyperref,makecell,subcaption,caption, relsize}
+\captionsetup{skip=0pt,belowskip=0pt,labelformat=empty}
+\captionsetup[subfigure]{skip=0pt, belowskip=0pt,labelformat=empty}
+\usepackage{amssymb,amsmath,bm,mathtools}
+\usepackage{fmtcount}
+\usepackage{array}
+\renewcommand\UrlFont{\color{blue}\rmfamily}
+\newcolumntype{x}[1]{>{\centering}p{#1}}
+\newcolumntype{y}[1]{>{\centering\arraybackslash\hspace{0pt}}p{#1}}
+\newcommand{\legendbox}[1]{%
+  \textcolor{#1}{\rule{\fontcharht\font`X}{\fontcharht\font`X}}%
+}
+\renewcommand\theadfont{\bfseries}
+
+\urlstyle{same}
+\DeclareCaptionType{InfoBox}
+\renewcommand*{\bibfont}{\footnotesize}
+\defbibenvironment{bibliography}
+	{\list
+		{\printtext[labelnumberwidth]{%
+			\printfield{labelprefix}%
+			\printfield{labelnumber}}
+		}%
+		{\setlength{\labelwidth}{\labelnumberwidth}%
+		\setlength{\leftmargin}{\labelwidth}%
+		\setlength{\labelsep}{\biblabelsep}%
+		\addtolength{\leftmargin}{\labelsep}%
+		\setlength{\itemsep}{\bibitemsep}%
+		\setlength{\parsep}{\bibparsep}}%
+		\renewcommand*{\makelabel}[1]{\hss##1}}
+	{\endlist}
+	{\item}
+\addbibresource{refs.bib}
+
+% https://tex.stackexchange.com/questions/148365/how-do-i-ask-beamer-to-exactly-fill-up-a-slide
+\def\itemsymbol{$\blacktriangleright$}
+\let\svpar\par
+\let\svitemize\itemize
+\let\svenditemize\enditemize
+\let\svitem\item
+\let\svcenter\center
+\let\svendcenter\endcenter
+\let\svcolumn\column
+\let\svendcolumn\endcolumn
+\def\newitem{\renewcommand\item[1][\itemsymbol]{\vfill\svitem[##1]}}%
+\def\newpar{\def\par{\svpar\vfill}}%
+\newcommand\stretchon{%
+  \newpar%
+  \renewcommand\item[1][\itemsymbol]{\svitem[##1]\newitem}%
+  \renewenvironment{itemize}%
+    {\svitemize}{\svenditemize\newpar\par}%
+  \renewenvironment{center}%
+    {\svcenter\newpar}{\svendcenter\newpar}%
+  \renewenvironment{column}[2]%
+    {\svcolumn{##1}\setlength{\parskip}{\columnskip}##2}%
+    {\svendcolumn\vspace{\columnskip}}%
+}
+\newcommand\stretchoff{%
+  \let\par\svpar%
+  \let\item\svitem%
+  \let\itemize\svitemize%
+  \let\enditemize\svenditemize%
+  \let\center\svcenter%
+  \let\endcenter\svendcenter%
+  \let\column\svcolumn%
+  \let\endcolumn\svendcolumn%
+}
+\newlength\columnskip
+\columnskip 0pt
+
+\DeclareFieldFormat{bibentrysetcount}{\mkbibparens{\mknumalph{#1}}}
+\DeclareFieldFormat{labelnumberwidth}{#1.}
+\DeclareNameAlias{sortname}{family-given}
+
+\DeclareCiteCommand{\citeyear}
+    {\usebibmacro{prenote}}
+    {\printfield{year}\printfield{extrayear}}
+    {\multicitedelim}
+    {\usebibmacro{postnote}}
+
+\DeclareCiteCommand{\citeyearpar}[\mkbibparens]
+    {\usebibmacro{prenote}}
+    {\printfield{year}\printfield{extrayear}}
+    {\multicitedelim}
+    {\usebibmacro{postnote}}
+
+\newcommand{\citel}[1]{\citeauthor{#1}, \citeyear{#1}}
+\newcommand{\citelb}[1]{\textbf{\citeauthor{#1}}, \textbf{\citeyear{#1}}}
+\renewcommand{\citep}[1]{(\citeauthor{#1}, \citeyear{#1})}
+
+
+%===========
+% Variables
+%===========
+% Campus (Pick one!)
+    \campus{Corvallis}   % choose Corvallis
+    %\campus{Cascades}   %    or Cascades logo
+
+% Presentation type (Pick one!)
+\presentmode{research}  % choose Research
+    %\presentmode{teaching}   %   or Teaching mode
+
+% Set values (if Teaching mode)
+\def\courseID{CS XXX}
+\def\courseName{Course Name}
+\def\term{Spring 202X}
+\def\professor{Professor}
+
+%===========
+% Title Page
+%===========
+\title{Probing for Advanced Music Theory Concepts in Generative Music Models}             % <== set Title
+
+\ifdef{\titleResearch}{
+    % RESEARCH
+    \subtitle{EvoMUSART: AI Across Music, Image, Language, and Sound}   % <== set Subtitle
+    \author{Derek Kwan and Patrick Donnelly}       % <== set Author
+    \date{Session 3A: April 8, 2026}  
+}{
+    % TEACHING, set the variables above
+    \subtitle{\courseID - \courseName}  
+    \author{\professor}
+    \date{\term}    
+}
+
+
+
+
+\begin{document}
+\maketitle
+
+
+\begin{frame}[t]{Contributions and Motivation}
+    \pause
+    \begin{block}{Contributions}
+       \begin{itemize}[<+->]
+           \item Created \textbf{SynTheory-Plus} dataset
+               \begin{itemize}[<+->]
+                   \item 153,876 raw audio files of five advanced music theory (MT) concepts (rhythm, loudness, harmony)
+               \end{itemize}
+           \item Probe OpenAI Jukebox \cite{dhariwal2020jukebox}, Meta MusicGen \cite{copet2023musicgen}, Encodec \cite{defossez2023high} for dataset concepts
+            \begin{itemize}[<+->]
+                \item train a concept property classifier \cite{belinkov2022probing} on frozen models
+                \item high accuracy = encoded
+               \end{itemize}
+       \end{itemize}
+    \end{block}
+    \pause
+    \vfill
+    \begin{block}{Motivation}
+        \begin{itemize}[<+->]
+            \item Audio = indirect representation of music
+            \item Encoding $\rightarrow$ concept representable by model
+                \begin{itemize}[<+->]
+                    \item Need representation for generation (future work)
+                \end{itemize}
+            \item No encoding = absence of music theory concepts, syntax
+        \end{itemize}
+    \end{block}
+\end{frame}
+
+
+\begin{frame}[t]{Dataset Creation}
+    % Regular block
+    \stretchon
+    \pause
+    \begin{block}{SynTheory-Plus}
+        \begin{itemize}[<+->]
+            \item extends Wei et al. \cite{wei2024music} probing/dataset creation on basic MT concepts
+        \begin{itemize}[<+->]
+            \item notes, intervals, scales, chords, chord progressions (triads), tempi, time signatures
+        \end{itemize}
+        \end{itemize}
+    \end{block}
+    \pause
+    \vfill
+    \begin{columns}[t]
+        \column{5cm}
+        \textbf{Rhythm and loudness}
+
+            \begin{itemize}[<+->]
+                \item Polyrhythms\footnotemark \\
+                \fbox{\includegraphics[height=1cm]{fig/music_fig/polyrhythms-12a11.cropped-small.png}}
+            \item Dynamics\\
+                \fbox{\includegraphics[height=0.8cm]{fig/music_fig/dynamics-hairpin.cropped-small.png}}
+
+            \end{itemize}
+            \pause
+            \vfill
+        \column{5cm}
+        \textbf{Harmony}
+            \begin{itemize}[<+->]
+                \item Seventh chords\\
+
+                    \fbox{\includegraphics[height=1cm]{fig/music_fig/seventhchords-inv.cropped-small.png}}
+                \item Mode mixture\\
+                    \fbox{\includegraphics[height=1cm]{fig/music_fig/modemix-mix.cropped-small.png}}
+                \item Secondary dominants\\
+                    \fbox{\includegraphics[height=1cm]{fig/music_fig/2ndary-2nd.cropped-small.png}}
+            \end{itemize}
+    \end{columns}
+
+    \stretchoff
+\end{frame}
+   \begin{frame}
+   \end{frame}
+\begin{frame}[allowframebreaks]
+    \frametitle{References}
+    \printbibliography
+\end{frame}
+
+\end{document}

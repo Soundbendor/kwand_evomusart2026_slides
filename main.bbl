@@ -1,0 +1,312 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global}
+    \entry{belinkov2022probing}{article}{}
+      \name{author}{1}{}{%
+        {{hash=1b1e0145098271245102c2c35a46ffe4}{%
+           family={Belinkov},
+           familyi={B\bibinitperiod},
+           given={Yonatan},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{1b1e0145098271245102c2c35a46ffe4}
+      \strng{fullhash}{1b1e0145098271245102c2c35a46ffe4}
+      \strng{bibnamehash}{1b1e0145098271245102c2c35a46ffe4}
+      \strng{authorbibnamehash}{1b1e0145098271245102c2c35a46ffe4}
+      \strng{authornamehash}{1b1e0145098271245102c2c35a46ffe4}
+      \strng{authorfullhash}{1b1e0145098271245102c2c35a46ffe4}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Probing classifiers have emerged as one of the prominent methodologies for interpreting and analyzing deep neural network models of natural language processing. The basic idea is simple{---}a classifier is trained to predict some linguistic property from a model{'}s representations{---}and has been used to examine a wide variety of models and properties. However, recent studies have demonstrated various methodological limitations of this approach. This squib critically reviews the probing classifiers framework, highlighting their promises, shortcomings, and advances.}
+      \field{journaltitle}{Computational Linguistics}
+      \field{month}{3}
+      \field{number}{1}
+      \field{title}{Probing Classifiers: Promises, Shortcomings, and Advances}
+      \field{volume}{48}
+      \field{year}{2022}
+      \field{pages}{207\bibrangedash 219}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1162/coli_a_00422
+      \endverb
+    \endentry
+    \entry{copet2023musicgen}{inproceedings}{}
+      \name{author}{8}{}{%
+        {{hash=754f41410033ef892e9ec8406be562b1}{%
+           family={Copet},
+           familyi={C\bibinitperiod},
+           given={Jade},
+           giveni={J\bibinitperiod}}}%
+        {{hash=7b9f656a709e39ab921a2319da205e6b}{%
+           family={Kreuk},
+           familyi={K\bibinitperiod},
+           given={Felix},
+           giveni={F\bibinitperiod}}}%
+        {{hash=392591856940aee2897c65ba822d427b}{%
+           family={Gat},
+           familyi={G\bibinitperiod},
+           given={Itai},
+           giveni={I\bibinitperiod}}}%
+        {{hash=cc980e5dc4f117cc7b9dc8e79b4e538d}{%
+           family={Remez},
+           familyi={R\bibinitperiod},
+           given={Tal},
+           giveni={T\bibinitperiod}}}%
+        {{hash=e5afa91c09819ce67cafdd2b14134a9d}{%
+           family={Kant},
+           familyi={K\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=a345e20a460089c920bb74098ed450db}{%
+           family={Synnaeve},
+           familyi={S\bibinitperiod},
+           given={Gabriel},
+           giveni={G\bibinitperiod}}}%
+        {{hash=b524686c039bdbe0e8cca661fca6b56c}{%
+           family={Adi},
+           familyi={A\bibinitperiod},
+           given={Yossi},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=f3337a1aeda0277bd20d66e29cc3808a}{%
+           family={Defossez},
+           familyi={D\bibinitperiod},
+           given={Alexandre},
+           giveni={A\bibinitperiod}}}%
+      }
+      \name{editor}{6}{}{%
+        {{hash=6d9c5f3daf57997af27b3617ec7d1fe9}{%
+           family={Oh},
+           familyi={O\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=85bc7cefdd5554b76135cee4b8e4ce02}{%
+           family={Naumann},
+           familyi={N\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=fbc410321d4ef88338a144a263d84a52}{%
+           family={Globerson},
+           familyi={G\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=b4c13335066154b96f9f6b69c52f1c34}{%
+           family={Saenko},
+           familyi={S\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=d5244a9be1ca0eac9110d23de0146408}{%
+           family={Hardt},
+           familyi={H\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=3cd8fe4b36223cabb80a65d5bca613b3}{%
+           family={Levine},
+           familyi={L\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Curran Associates, Inc.}%
+      }
+      \strng{namehash}{7d101684c757e8e56c9953e048a328f7}
+      \strng{fullhash}{4d121505230aa90916817b0deb09e7cc}
+      \strng{bibnamehash}{4d121505230aa90916817b0deb09e7cc}
+      \strng{authorbibnamehash}{4d121505230aa90916817b0deb09e7cc}
+      \strng{authornamehash}{7d101684c757e8e56c9953e048a328f7}
+      \strng{authorfullhash}{4d121505230aa90916817b0deb09e7cc}
+      \strng{editorbibnamehash}{c4805185ea5603cbf8bdc85fe57d1ec3}
+      \strng{editornamehash}{12307d0f1d6230fcc2ad01b24f51815f}
+      \strng{editorfullhash}{c4805185ea5603cbf8bdc85fe57d1ec3}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Advances in Neural Information Processing Systems}
+      \field{title}{Simple and Controllable Music Generation}
+      \field{volume}{36}
+      \field{year}{2023}
+      \field{pages}{47704\bibrangedash 47720}
+      \range{pages}{17}
+    \endentry
+    \entry{defossez2023high}{article}{}
+      \name{author}{4}{}{%
+        {{hash=5dbeaae01b9f285b48c87885d9e41e8d}{%
+           family={Défossez},
+           familyi={D\bibinitperiod},
+           given={Alexandre},
+           giveni={A\bibinitperiod}}}%
+        {{hash=754f41410033ef892e9ec8406be562b1}{%
+           family={Copet},
+           familyi={C\bibinitperiod},
+           given={Jade},
+           giveni={J\bibinitperiod}}}%
+        {{hash=a345e20a460089c920bb74098ed450db}{%
+           family={Synnaeve},
+           familyi={S\bibinitperiod},
+           given={Gabriel},
+           giveni={G\bibinitperiod}}}%
+        {{hash=b524686c039bdbe0e8cca661fca6b56c}{%
+           family={Adi},
+           familyi={A\bibinitperiod},
+           given={Yossi},
+           giveni={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{33e73d8e53db526a4abce9faef735d36}
+      \strng{fullhash}{27fb12883a67746f36c09144dde46579}
+      \strng{bibnamehash}{27fb12883a67746f36c09144dde46579}
+      \strng{authorbibnamehash}{27fb12883a67746f36c09144dde46579}
+      \strng{authornamehash}{33e73d8e53db526a4abce9faef735d36}
+      \strng{authorfullhash}{27fb12883a67746f36c09144dde46579}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2835-8856}
+      \field{journaltitle}{Transactions on Machine Learning Research}
+      \field{title}{High Fidelity Neural Audio Compression}
+      \field{year}{2023}
+    \endentry
+    \entry{dhariwal2020jukebox}{misc}{}
+      \name{author}{6}{}{%
+        {{hash=4164e43d8cf919f5e3f8d80f5ea23f36}{%
+           family={Dhariwal},
+           familyi={D\bibinitperiod},
+           given={Prafulla},
+           giveni={P\bibinitperiod}}}%
+        {{hash=3dd736ee38ff1cbcc6f0d05487b9950b}{%
+           family={Jun},
+           familyi={J\bibinitperiod},
+           given={Heewoo},
+           giveni={H\bibinitperiod}}}%
+        {{hash=abd07c8b248e2a710d672bd6e50db3e0}{%
+           family={Payne},
+           familyi={P\bibinitperiod},
+           given={Christine},
+           giveni={C\bibinitperiod}}}%
+        {{hash=37a96525bc70870f8509160f7eccf4b7}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Jong\bibnamedelima Wook},
+           giveni={J\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=a812c46caad94fc8701be37871f303ba}{%
+           family={Radford},
+           familyi={R\bibinitperiod},
+           given={Alec},
+           giveni={A\bibinitperiod}}}%
+        {{hash=8d569d1d5b8b5a7836017a98b430f959}{%
+           family={Sutskever},
+           familyi={S\bibinitperiod},
+           given={Ilya},
+           giveni={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{b2af610299882fc449cae3384f26e206}
+      \strng{fullhash}{7936612a06bd050ee5f68e6703854477}
+      \strng{bibnamehash}{7936612a06bd050ee5f68e6703854477}
+      \strng{authorbibnamehash}{7936612a06bd050ee5f68e6703854477}
+      \strng{authornamehash}{b2af610299882fc449cae3384f26e206}
+      \strng{authorfullhash}{7936612a06bd050ee5f68e6703854477}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{eess.AS}
+      \field{eprinttype}{arXiv}
+      \field{title}{Jukebox: A Generative Model for Music}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.48550/arXiv.2005.00341
+      \endverb
+    \endentry
+    \entry{wei2024music}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=dcdaacce994ca42cc3704f47723646c5}{%
+           family={Wei},
+           familyi={W\bibinitperiod},
+           given={Megan},
+           giveni={M\bibinitperiod}}}%
+        {{hash=43dcf45716011132f79a4309e6868510}{%
+           family={Freeman},
+           familyi={F\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=a53bb69fcb99ecc1daaa649ffe82ca5c}{%
+           family={Donahue},
+           familyi={D\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod}}}%
+        {{hash=7437556e576c6f4e2ade58a9aa980ec5}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={Chen},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {ISMIR}%
+      }
+      \strng{namehash}{6ca56a6eb4025f8574db45110d6dd9ca}
+      \strng{fullhash}{7b0299f0fe031829cadbc7b8f88d1d2f}
+      \strng{bibnamehash}{7b0299f0fe031829cadbc7b8f88d1d2f}
+      \strng{authorbibnamehash}{7b0299f0fe031829cadbc7b8f88d1d2f}
+      \strng{authornamehash}{6ca56a6eb4025f8574db45110d6dd9ca}
+      \strng{authorfullhash}{7b0299f0fe031829cadbc7b8f88d1d2f}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 25th International Society for Music Information Retrieval Conference}
+      \field{month}{11}
+      \field{title}{Do Music Generation Models Encode Music Theory?}
+      \field{venue}{San Francisco, California, USA and Online}
+      \field{year}{2024}
+      \field{pages}{680\bibrangedash 687}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.5281/zenodo.14877427
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.5281/zenodo.14877427
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5281/zenodo.14877427
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
